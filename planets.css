@@ -1,0 +1,123 @@
+/*Style for The Planets content page*/
+
+.planets-main {
+  background-image: url("https://cdn.glitch.global/b93a6be7-46ff-491d-825d-d8485f4ad2d5/TWDV9m.gif?v=1714510966352");
+}
+
+.planets-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 25px;
+  row-gap: 25px;
+  margin-bottom: 0px;
+  margin-top: 30px;
+  padding: 30px 20px 150px 20px;
+  @media only screen and (max-width: 600px) {
+    width: 100%;
+    padding: 0;
+    margin-top: 15px;
+  }
+}
+.planets-title {
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 0px;
+  text-align: center;
+  color: #faf4dc;
+  padding-top: 50px;
+  padding-bottom: 30px;
+
+  @media only screen and (max-width: 600px) {
+    font-size: 22px;
+    padding: 10px 0;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+}
+.planet-container {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+/* Styles for the Buttons*/
+button {
+  width: 100%;
+  justify-content: center;
+  background-color: #faf4dc;
+  border-radius: 100px;
+  box-shadow: rgba(239, 220, 143, 0.2) 0 -25px 18px -14px inset,
+    rgba(239, 220, 143, 0.15) 0 1px 2px, rgba(239, 220, 143, 0.15) 0 2px 4px,
+    rgba(239, 220, 143, 0.15) 0 4px 8px, rgba(239, 220, 143, 0.15) 0 8px 16px,
+    rgba(239, 220, 143, 0.15) 0 16px 32px;
+  color: #4c421d;
+  cursor: pointer;
+  display: inline-block;
+  font-family: CerebriSans-Regular, -apple-system, system-ui, Roboto, sans-serif;
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 250ms;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  @media only screen and (max-width: 600px) {
+    font-size: 12px;
+  }
+}
+
+button:hover {
+  box-shadow: rgba(239, 220, 143, 0.35) 0 -25px 18px -14px inset,
+    rgba(239, 220, 143, 0.25) 0 1px 2px, rgba(239, 220, 143, 0.25) 0 2px 4px,
+    rgba(239, 220, 143, 0.25) 0 4px 8px, rgba(239, 220, 143, 0.25) 0 8px 16px,
+    rgba(239, 220, 143, 0.25) 0 16px 32px;
+  transform: scale(1.05) rotate(-1deg);
+}
+
+@-webkit-keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* End of Button Styles*/
+
+/* Styles for Content Inside Buttons*/
+.planet-content {
+  display: none;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+  flex-direction: column;
+  margin-top: 30px;
+  border: solid;
+  border-radius: 25px;
+  padding: 10px;
+  background-color: rgba(250 244 220 / 0.2);
+  color: #faf4dc;
+}
+
+/* End of Planet Images */
+.symbol {
+  width: 100px;
+  margin: auto;
+  height: auto;
+  filter: invert(100%);
+}
+/* End of Planet Images*/
+/* End of Styles for Content Inside Buttons*/
+/*End of Styles for The Planets Content Page*/

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Astrology Quiz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="quiz.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script defer src="quiz.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="./index.html">
+        <img
+          class="header-logo"
+          src="https://cdn.glitch.global/b93a6be7-46ff-491d-825d-d8485f4ad2d5/logo.png?v=1714497359184"
+          href="./index.html"
+          alt="Astropedia Logo"
+        />
+      </a>
+      <nav>
+        <ul class="main-nav">
+          <li class="main-nav-item">
+            <a class="main-nav-link" href="planets.html">The Planets</a>
+          </li>
+          <li class="main-nav-item">
+            <a class="main-nav-link" href="zodiac-signs.html"
+              >The Zodiac Signs</a
+            >
+          </li>
+          <li class="main-nav-item">
+            <a class="main-nav-link" href="houses.html">The Houses</a>
+          </li>
+          <li class="main-nav-item">
+            <a class="main-nav-link" href="quiz.html">Astrology Quiz</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="quiz-main">
+      <h1 class="quiz-title">Astrology Quiz</h1>
+      <div class="quiz">
+        <div class="progressbar">
+          <p>Question <span id="current-question"></span>/5</p>
+        </div>
+        <div class="question-card" id="question">
+          <p class="question-card__title" id="question-text">
+            questionquestionquestionquestionquestionquestionquestionquestionquestionquestionquestionquestion
+          </p>
+          <div>
+            <div class="answer-container">
+              <input type="radio" id="1" value="0" name="answers" />
+              <label for="1" id="option0">answer1</label>
+            </div>
+            <div class="answer-container">
+              <input type="radio" id="2" value="1" name="answers" />
+              <label for="2" id="option1">answer2</label>
+            </div>
+            <div class="answer-container">
+              <input type="radio" id="3" value="2" name="answers" />
+              <label for="3" id="option2">answer3</label>
+            </div>
+          </div>
+          <button id="next"><strong>Next</strong></button>
+        </div>
+        <div id="result" class="question-card result-card">
+          <p>Your Score:</p>
+          <span id="score">0</span>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p>Content has been sourced and modified from several websites.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,182 @@
+/*Global Style for Website*/
+
+/* navigation bar */
+.main-nav {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav-link {
+  font-family: "Roboto";
+  position: relative;
+  display: block;
+  color: #efd886;
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 10px 25px;
+  transition: all 0.5s;
+  @media only screen and (max-width: 600px) {
+    font-size: 12px;
+    padding: 5px 5px;
+  }
+}
+
+.main-nav-link:hover:after  {
+  content: "";
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  transition: width 1s;
+  height: 2px;
+  background: #efd886;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #03256c;
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  padding-left: 80px;
+  padding-right: 80px;
+
+  @media only screen and (max-width: 600px) {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+.header-logo {
+  height: 100px;
+  width: auto;
+  text-decoration: none;
+  padding: 8px;
+  @media only screen and (max-width: 600px) {
+    height: 50px;
+    padding: 10px;
+  }
+}
+/* end of navigation bar*/
+
+body {
+  background-color: #faf4dc;
+  margin: 0;
+  font-family: "Roboto";
+}
+
+.astropedia-intro {
+  background-image: url("https://cdn.glitch.global/b93a6be7-46ff-491d-825d-d8485f4ad2d5/TWDV9m.gif?v=1714510966352");
+  margin: 0;
+  text-align: center;
+  padding: 20%;
+  color: #faf4dc;
+  font-size: 24px;
+  text-shadow: 1px 1px 1px bisque;
+  font-size: 50px;
+  @media only screen and (max-width: 600px) {
+    font-size: 22px;
+  }
+}
+
+.row-information {
+  display: flex;
+  margin-left: 60px;
+  margin-right: 60px;
+  @media only screen and (max-width: 600px) {
+    flex-direction: column;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+}
+
+.title {
+  margin-bottom: 0;
+}
+
+.catchphrase {
+  margin-top: 10px;
+}
+.definition {
+  text-align: center;
+  position: relative;
+  padding: 15px;
+  word-wrap: break-word;
+  color: #4c421d;
+  max-width: 600px;
+  margin: auto;
+  flex: 1;
+}
+.wiki-link {
+  color: #4c421d;
+}
+
+.wiki-link:hover {
+  color: #03256c;
+}
+
+.intro-video {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+}
+
+/* API Style */
+.quote-section {
+  width: 70%;
+  margin: auto;
+  position: relative;
+  background-color: #faf4dc;
+  color: #4c421d;
+  padding: 45px 0;
+  text-align: center;
+  font-size: 24px;
+  @media only screen and (max-width: 600px) {
+    width: 85%;
+    font-size: 20px;
+  }
+}
+
+.quote-section .author {
+  font-size: 16px;
+  @media only screen and (max-width: 600px) {
+    font-size: 12px;
+  }
+}
+
+.divider-top {
+  border-top: 2px solid rgba(0.5, 0.5, 0.5, 0.3);
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+}
+
+/* End of API Style */
+
+/*Footer*/
+
+footer {
+  background-color: #03256c;
+  padding: 10px 25px;
+  color: #efd886;
+  font-weight: 300;
+  font-size: 18px;
+  text-align: center;
+  @media only screen and (max-width: 600px) {
+    font-size: 12px;
+  }
+}
+/* End of Footer */

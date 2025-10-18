@@ -1,0 +1,101 @@
+/* Styles for Astrology Quiz Page */
+
+.quiz-main {
+  background-image: url("https://cdn.glitch.global/b93a6be7-46ff-491d-825d-d8485f4ad2d5/TWDV9m.gif?v=1714510966352");
+  min-height: 600px;
+}
+
+.quiz-title {
+  margin: 0;
+  padding-top: 40px;
+  color: #faf4dc;
+  text-align: center;
+
+  @media only screen and (max-width: 600px) {
+    padding-left: 10px;
+    font-size: 22px;
+  }
+}
+
+/* Styles for The Quiz */
+.quiz {
+  margin: auto;
+  width: max-content;
+  padding-bottom: 60px;
+  max-width: 500px;
+  width: 85%;
+  transition: all 0.5s;
+  @media only screen and (max-width: 600px) {
+    font-size: 14px;
+    padding-bottom: 40px;
+  }
+}
+
+.question-card {
+  background-color: #faf4dc;
+  color: #4c421d;
+  box-shadow: 5px 5px 15px rgba(1, 1, 1, 0.5);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.question-card__title {
+  line-break: anywhere;
+  font-weight: bold;
+}
+
+.answer-container {
+  padding: 10px;
+  border-radius: 5px;
+  border-color: #4c421d;
+  border-style: solid;
+  border-width: thin;
+  margin: 15px 0;
+}
+
+.progressbar {
+  margin-bottom: 15px;
+  color: #faf4dc;
+}
+
+.result-card {
+  display: none;
+  flex-direction: column;
+  text-align: center;
+}
+
+button {
+  width: 100%;
+  justify-content: center;
+  background-color: #faf4dc;
+  border-radius: 100px;
+  box-shadow: rgba(239, 220, 143, 0.2) 0 -25px 18px -14px inset,
+    rgba(239, 220, 143, 0.15) 0 1px 2px, rgba(239, 220, 143, 0.15) 0 2px 4px,
+    rgba(239, 220, 143, 0.15) 0 4px 8px, rgba(239, 220, 143, 0.15) 0 8px 16px,
+    rgba(239, 220, 143, 0.15) 0 16px 32px;
+  color: #4c421d;
+  cursor: pointer;
+  display: inline-block;
+  font-family: CerebriSans-Regular, -apple-system, system-ui, Roboto, sans-serif;
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 250ms;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  @media only screen and (max-width: 600px) {
+    font-size: 12px;
+  }
+}
+
+button:hover {
+  box-shadow: rgba(239, 220, 143, 0.35) 0 -25px 18px -14px inset,
+    rgba(239, 220, 143, 0.25) 0 1px 2px, rgba(239, 220, 143, 0.25) 0 2px 4px,
+    rgba(239, 220, 143, 0.25) 0 4px 8px, rgba(239, 220, 143, 0.25) 0 8px 16px,
+    rgba(239, 220, 143, 0.25) 0 16px 32px;
+}
+/* End of Styles for the Quiz */
+/* End of Styles for the Astrology Quiz Page */

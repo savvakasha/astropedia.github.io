@@ -1,0 +1,101 @@
+/* Styles for the Zodiac Signs Content Page */
+
+.zodiac-sign-main {
+  background-image: url("https://cdn.glitch.global/b93a6be7-46ff-491d-825d-d8485f4ad2d5/TWDV9m.gif?v=1714510966352");
+  padding-bottom: 50px;
+  color: #faf4dc;
+}
+.zodiac-title {
+  text-align: center;
+  margin: 0;
+  padding: 40px 0;
+  @media only screen and (max-width: 600px) {
+    font-size: 22px;
+    padding: 20px 0;
+  }
+}
+
+.row {
+  margin: 50px auto;
+  border: 2px solid;
+  width: 70%;
+  border-radius: 20px;
+  border-color: #faf4dc;
+  background: rgba(0.5, 0.5, 0.5, 0.3);
+  @media only screen and (max-width: 600px) {
+    margin: 30px auto;
+    width: 90%;
+  }
+}
+
+.zodiac-sign-main h2 {
+  @media only screen and (max-width: 600px) {
+    margin: 5px 0;
+  }
+}
+
+@media (min-width: 900px) {
+  .row {
+    display: flex;
+  }
+  .row-reversed {
+    flex-direction: row-reverse;
+  }
+}
+
+@media (min-width: 900px) {
+  .column {
+    margin: 0 25px;
+    flex: 1;
+  }
+}
+
+/* Styles for the Columns */
+
+.column {
+  flex: 1;
+  padding: 50px;
+}
+
+.column-symbol {
+  padding: 0 50px;
+  text-align: center;
+  display: flex;
+  color: white;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  @media only screen and (max-width: 600px) {
+    padding: 0 25px;
+    font-size: 14px;
+  }
+}
+
+.column-sign-description {
+  text-align: center;
+  background-color: rgba(250 244 220 / 0.3);
+  padding: 40px;
+  /*   background: bisque; */
+  word-wrap: break-word;
+  flex: 1;
+  @media only screen and (max-width: 600px) {
+    padding: 5px 25px;
+    font-size: 14px;
+  }
+}
+/* End of Styles for the Columns */
+
+/* Styles of Symbol Images */
+.symbol {
+  width: 100px;
+  height: auto;
+  @media only screen and (max-width: 600px) {
+    width: 80px;
+  }
+}
+.zodiac-sign-main img {
+  filter: invert(100%);
+}
+
+/* End of Style of Symbol Images*/
+/* End of Styles for the Zodiac Signs Content Page */
